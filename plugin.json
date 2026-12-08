@@ -3,8 +3,13 @@
   "displayName": "SiteFabric",
   "version": "1.0.0",
   "description": "Manage multi-website CMS pages, technical SEO, lead forms, deployments, and Marketplace apps on SiteFabric via remote MCP (mcp.sitefabric.space) and CLI skills.",
+  "author": {
+    "name": "SiteFabric",
+    "url": "https://sitefabric.space"
+  },
   "logo": "assets/logo.png",
   "homepage": "https://docs.sitefabric.space/mcp",
+  "repository": "https://github.com/sparklogicx/sitefabric-mcp",
   "suggestedPrompts": [
     "List my SiteFabric websites and summarize recent leads and deployments",
     "Create and publish a new SEO-optimized landing page in SiteFabric CMS",

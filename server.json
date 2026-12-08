@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "space.sitefabric/mcp",
+  "title": "SiteFabric MCP Server",
+  "description": "Manage multi-website CMS pages, technical SEO, lead forms, CRM leads, deployments, and Marketplace apps on SiteFabric.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.sitefabric.space/mcp",
+  "repository": {
+    "url": "https://github.com/sparklogicx/sitefabric-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sitefabric.space",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token generated in SiteFabric Portal (/admin/users -> CLI Auth Tokens), formatted as 'Bearer sf_tok_...'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
