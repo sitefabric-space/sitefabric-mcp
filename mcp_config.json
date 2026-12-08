@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sitefabric": {
+      "serverUrl": "https://mcp.sitefabric.space",
+      "headers": {
+        "Authorization": "Bearer ${SITEFABRIC_TOKEN}"
+      }
+    }
+  }
+}

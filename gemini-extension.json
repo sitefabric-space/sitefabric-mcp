@@ -1,0 +1,14 @@
+{
+  "name": "sitefabric",
+  "version": "1.0.0",
+  "description": "SiteFabric multi-website CMS, SEO, Lead Forms, and Marketplace App SDK integration.",
+  "mcpServers": {
+    "sitefabric": {
+      "httpUrl": "https://mcp.sitefabric.space",
+      "headers": {
+        "Authorization": "Bearer ${SITEFABRIC_TOKEN}"
+      }
+    }
+  },
+  "contextFileName": "rules/AGENTS.md"
+}
