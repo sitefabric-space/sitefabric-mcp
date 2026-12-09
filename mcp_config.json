@@ -4,7 +4,15 @@
       "serverUrl": "https://mcp.sitefabric.space",
       "headers": {
         "Authorization": "Bearer ${SITEFABRIC_TOKEN}"
-      }
+      },
+      "variables": [
+        {
+          "name": "SITEFABRIC_TOKEN",
+          "title": "SiteFabric Auth Token",
+          "description": "Personal CLI/MCP Auth Token (sf_tok_...) generated in SiteFabric Portal under /admin/users -> CLI Auth Tokens.",
+          "link": "https://portal.sitefabric.space/admin/users"
+        }
+      ]
     }
   }
 }
