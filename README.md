@@ -20,13 +20,13 @@ Connect **Google Antigravity**, **Gemini CLI**, **Cursor**, **VS Code**, and **C
 ### Gemini CLI
 ```bash
 export SITEFABRIC_TOKEN="sf_tok_your_token"
-gemini extensions install https://github.com/sparklogicx/sitefabric-mcp
+gemini extensions install https://github.com/sitefabric-space/sitefabric-mcp
 ```
 
 ### Google Antigravity
 Add `SITEFABRIC_TOKEN` to **Settings → Environment**, or clone into `~/.gemini/config/plugins/sitefabric`:
 ```bash
-git clone https://github.com/sparklogicx/sitefabric-mcp.git ~/.gemini/config/plugins/sitefabric
+git clone https://github.com/sitefabric-space/sitefabric-mcp.git ~/.gemini/config/plugins/sitefabric
 ```
 
 ### Cursor / VS Code / Claude (Remote MCP Config)

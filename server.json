@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "websiteUrl": "https://docs.sitefabric.space/mcp",
   "repository": {
-    "url": "https://github.com/sparklogicx/sitefabric-mcp",
+    "url": "https://github.com/sitefabric-space/sitefabric-mcp",
     "source": "github"
   },
   "remotes": [
