@@ -3,7 +3,7 @@
   "name": "space.sitefabric/mcp",
   "title": "SiteFabric MCP Server",
   "description": "Manage SiteFabric CMS pages, technical SEO, lead forms, CRM leads, deployments, and apps.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://docs.sitefabric.space/mcp",
   "repository": {
     "url": "https://github.com/sitefabric-space/sitefabric-mcp",
