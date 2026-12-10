@@ -5,6 +5,7 @@ Connect **Google Antigravity**, **Gemini CLI**, **Cursor**, **VS Code**, and **C
 - **Endpoint**: `https://mcp.sitefabric.space` (Streamable HTTP)
 - **Health Check**: `https://mcp.sitefabric.space/health`
 - **Documentation**: [https://docs.sitefabric.space/mcp](https://docs.sitefabric.space/mcp)
+- **Support**: [dev.sitefabric@gmail.com](mailto:dev.sitefabric@gmail.com)
 
 ---
 
