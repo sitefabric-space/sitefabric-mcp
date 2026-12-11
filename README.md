@@ -24,11 +24,30 @@ export SITEFABRIC_TOKEN="sf_tok_your_token"
 gemini extensions install https://github.com/sitefabric-space/sitefabric-mcp
 ```
 
-### Google Antigravity
-Add `SITEFABRIC_TOKEN` to **Settings → Environment**, or clone into `~/.gemini/config/plugins/sitefabric`:
+### Google Antigravity — macOS & Linux
 ```bash
+# Option A: Clone directly into Antigravity's plugins folder
+mkdir -p ~/.gemini/config/plugins
 git clone https://github.com/sitefabric-space/sitefabric-mcp.git ~/.gemini/config/plugins/sitefabric
+
+# Option B: Via Antigravity CLI (agy)
+agy plugin install https://github.com/sitefabric-space/sitefabric-mcp
 ```
+Then open **Antigravity → Customizations → Installed → SiteFabric**, enter your `sf_tok_...` token in **SiteFabric Auth Token (`SITEFABRIC_TOKEN`)**, and enable the plugin (or export `SITEFABRIC_TOKEN` in `~/.zshrc` / `~/.bashrc`).
+
+### Google Antigravity — Windows (PowerShell)
+```powershell
+# Option A: Clone directly into Antigravity's plugins folder
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.gemini\config\plugins" | Out-Null
+git clone https://github.com/sitefabric-space/sitefabric-mcp.git "$env:USERPROFILE\.gemini\config\plugins\sitefabric"
+
+# Option B: Via Antigravity CLI (agy)
+agy plugin install https://github.com/sitefabric-space/sitefabric-mcp
+
+# Optional: Save SITEFABRIC_TOKEN as a persistent Windows user env variable (then restart Antigravity)
+[Environment]::SetEnvironmentVariable("SITEFABRIC_TOKEN", "sf_tok_your_token_here", "User")
+```
+Then open **Antigravity → Customizations → Installed → SiteFabric**, paste your `sf_tok_...` token if not set via environment variable, and toggle **SiteFabric** ON.
 
 ### Cursor / VS Code / Claude (Remote MCP Config)
 Add to your MCP configuration (`mcp_config.json` / `.cursor/mcp.json` / `.vscode/mcp.json`):
